@@ -21,9 +21,9 @@ I am a pragmatic, business-first **Systems Architect and Full-Stack Software Eng
 
 What sets me apart is **End-to-End Domain Ownership**: I don't just write code in isolation from tickets—I have led real-world commercial operations on the ground in the UK. I identify revenue bottlenecks, compliance risks, and operational friction, and I engineer complete, resilient production platforms from database schema and Linux kernel tuning to AI-powered executive interfaces.
 
-* 🏗️ **Production Cloud ERP & FinTech Architect:** Sole architect and lead engineer of a live commercial **Fleet, Legal Contract & FinTech Ledger ERP (`v1.9.172`)** managing **200+ registered commercial motorcycles (150+ in active circulation)** in Birmingham, UK on **Google Cloud Platform (GCP)** with **~3.9ms internal API latency** and **99.9% uptime**.
+* 🏗️ **Production Cloud ERP & FinTech Architect:** Sole architect and lead engineer of a live commercial **Fleet, Legal Contract & FinTech Ledger ERP (`v1.10.3`)** with **White-Label Multi-Tenant SaaS** architecture, managing **200+ registered commercial motorcycles (150+ in active circulation)** in Birmingham, UK on **Google Cloud Platform (GCP)** with **~3.9ms internal API latency** and **99.9% uptime**.
 * 🧠 **Applied AI Agents & Multimodal Engineering:** Builder of production **Multi-Turn Autonomous AI Copilots (Google Gemini 3.5 Flash)** featuring **Zero-Trust Read-Only Text-to-SQL Engines**, **Multimodal Vision OCR** for statutory document verification, UK GDPR PII masking, and real-time USD token spend governance.
-* ⚡ **AI-Augmented Engineering Velocity:** Combining 16+ years of systems fundamentals with modern agentic workflows, automated TDD suites (**67 deterministic test suites / 280+ unit & integration tests**), and zero-downtime Git Hook CI/CD pipelines to ship enterprise-grade features with exceptional speed and reliability.
+* ⚡ **AI-Augmented Engineering Velocity:** Combining 16+ years of systems fundamentals with modern agentic workflows, automated TDD suites (**70 deterministic test suites / 375+ unit & integration tests**), and zero-downtime Git Hook CI/CD pipelines to ship enterprise-grade features with exceptional speed and reliability.
 * 🎓 **Academic & Technical Foundation:**
   * 🎓 **Degree in Systems Analysis & Development** — *UNINASSAU (2016)*
   * 📊 **Postgraduate Degree in Data Analysis** — *Data Science Academy*
@@ -36,17 +36,18 @@ What sets me apart is **End-to-End Domain Ownership**: I don't just write code i
 ## 🏆 Flagship Production System (Live in the UK)
 
 ### 🏍️ [Enterprise Fleet, FinTech Ledger & AI Operations Platform (UK Market)](https://github.com/tmuniz570/enterprise-fleet-management-showcase)
-> **Live Commercial Production (`v1.9.172`)** | *Python 3.10+ • Flask 3.0 • PostgreSQL 14 • Google Cloud Platform (GCP) • Gemini 3.5 Flash • Docker • Nginx*
+> **Live Commercial Production (`v1.10.3`)** | *Python 3.10+ • Flask 3.0 • PostgreSQL 14/16 • Google Cloud Platform (GCP) • Gemini 3.5 Flash • Docker Compose • Caddy 2 • Nginx*
 
 A mission-critical Vertical SaaS & ERP engineered from the ground up to automate commercial motorcycle rentals, rent-to-buy instalment sales, weekly recurring billing, UK statutory vehicle compliance, and remote cryptographic contract execution.
 
 | Metric | Production Benchmark | Engineering Highlight |
 | :--- | :--- | :--- |
 | **Commercial Scale** | **200+ Registered Fleet Vehicles** | Full asset, V5C logbook, GPS tracker lifecycle, Rent-to-Buy state machine & UK claims |
+| **Multi-Tenant SaaS** | **White-Label & Docker Stack** | `TenantSettings` branding, 6 route/UI feature flags, dynamic PWA manifest, tier CLI provisioning & isolated Postgres/Caddy/Evolution containers |
 | **API Performance** | **~3.9ms P50 Latency** | SQLAlchemy `joinedload`, B-tree indexing, `vm.swappiness=10` & 07:45 AM cache warm-up |
 | **AI Executive Copilot** | **6+1 Turn Autonomous Agent** | 12 domain tools, AST-sandboxed Read-Only Text-to-SQL (`SELECT`/`WITH`) & Multimodal OCR |
 | **Concurrency Armor** | **Zero Double-Billing** | Multi-worker Gunicorn protected by POSIX `fcntl.flock` + DB `JobExecutionLock` mutexes |
-| **Legal & Compliance** | **100% Paperless UK Law** | Remote WhatsApp e-signing (`/assinar/<token>`), Schedule 1 Warranties, DVLA SORN/MOT/askMID |
+| **Legal & Compliance** | **100% Paperless UK Law** | Remote WhatsApp e-signing (`/assinar/<token>`), Schedule 1 Warranties, A4 Inspection PDF dossiers, DVLA SORN/MOT/askMID |
 | **Mobile PWA & Media** | **~85% Bandwidth Reduction** | Client-side HTML5 Canvas WebP compression for field yard check-in/out inspections |
 
 👉 **[Read the Complete Engineering Case Study, Mermaid Diagrams & STAR Deep-Dives ↗](https://github.com/tmuniz570/enterprise-fleet-management-showcase)**
@@ -69,7 +70,7 @@ A mission-critical Vertical SaaS & ERP engineered from the ground up to automate
 ![Flask](https://img.shields.io/badge/Flask_3.0_(WSGI)-000000?style=flat-square&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_14-336791?style=flat-square&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_14%2F16-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server_DBA-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/Vanilla_ES6+_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PWA](https://img.shields.io/badge/Mobile_First_PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
@@ -78,7 +79,7 @@ A mission-critical Vertical SaaS & ERP engineered from the ground up to automate
 ![GCP](https://img.shields.io/badge/Google_Cloud_(GCP)-Compute_Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux_Ubuntu_LTS-Kernel_Tuning-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-Edge_Security_%26_TLS_1.3-009639?style=flat-square&logo=nginx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Microservices-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_Compose-Multi--Tenant_SaaS-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Gunicorn](https://img.shields.io/badge/Gunicorn_%26_systemd-Zero--Downtime_CI%2FCD-499848?style=flat-square&logo=gunicorn&logoColor=white)
 ![WhatsApp API](https://img.shields.io/badge/Evolution_API_v2-Baileys_WebSockets-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 
@@ -88,7 +89,7 @@ A mission-critical Vertical SaaS & ERP engineered from the ground up to automate
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
-| **[`enterprise-fleet-management-showcase`](https://github.com/tmuniz570/enterprise-fleet-management-showcase)** | **Cloud ERP, FinTech & AI Agents** | Production Architecture Showcase of the UK Fleet ERP: Multi-Turn Gemini 3.5 AI Copilot, Read-Only Text-to-SQL, Double-Entry Ledger, Remote e-Signing & GCP Hardening. |
+| **[`enterprise-fleet-management-showcase`](https://github.com/tmuniz570/enterprise-fleet-management-showcase)** | **Cloud ERP, FinTech & AI Agents** | Production Architecture Showcase of the UK Fleet ERP: White-Label Multi-Tenant SaaS & Docker Packaging, Multi-Turn Gemini 3.5 AI Copilot, Read-Only Text-to-SQL, Double-Entry Ledger, Remote e-Signing & GCP Hardening. |
 | **[`MyFirstChatUsingGroqLangchain`](https://github.com/tmuniz570/MyFirstChatUsingGroqLangchain)** | **Conversational AI / LLMs** | Ultra-low-latency conversational AI implementation leveraging Python, LangChain, and the Groq LPU inference engine. |
 | **[`Beta-Bank-Churn-Analysis-and-Predict`](https://github.com/tmuniz570/Beta-Bank-Churn-Analysis-and-Predict)** | **Machine Learning (FinTech)** | Retail banking customer churn prediction using supervised classification, class imbalance optimization, and ROC-AUC evaluation (`Scikit-Learn`). |
 | **[`Insurance-Statement-Linear-Regression`](https://github.com/tmuniz570/Insurance-Statement-Linear-Regression)** | **Predictive Modeling** | Linear regression modeling and statistical feature analysis on insurance claim statements using Python and Pandas. |
