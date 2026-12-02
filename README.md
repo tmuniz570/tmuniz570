@@ -21,9 +21,9 @@ I am a pragmatic, business-first **Systems Architect and Full-Stack Software Eng
 
 What sets me apart is **End-to-End Domain Ownership**: I don't just write code in isolation from tickets—I have led real-world commercial operations on the ground in the UK. I identify revenue bottlenecks, compliance risks, and operational friction, and I engineer complete, resilient production platforms from database schema and Linux kernel tuning to AI-powered executive interfaces.
 
-* 🏗️ **Production Cloud ERP & FinTech Architect:** Sole architect and lead engineer of a live commercial **Fleet, Legal Contract & FinTech Ledger ERP (`v1.10.3`)** with **White-Label Multi-Tenant SaaS** architecture, managing **200+ registered commercial motorcycles (150+ in active circulation)** in Birmingham, UK on **Google Cloud Platform (GCP)** with **~3.9ms internal API latency** and **99.9% uptime**.
-* 🧠 **Applied AI Agents & Multimodal Engineering:** Builder of production **Multi-Turn Autonomous AI Copilots (Google Gemini 3.5 Flash)** featuring **Zero-Trust Read-Only Text-to-SQL Engines**, **Multimodal Vision OCR** for statutory document verification, UK GDPR PII masking, and real-time USD token spend governance.
-* ⚡ **AI-Augmented Engineering Velocity:** Combining 16+ years of systems fundamentals with modern agentic workflows, automated TDD suites (**70 deterministic test suites / 375+ unit & integration tests**), and zero-downtime Git Hook CI/CD pipelines to ship enterprise-grade features with exceptional speed and reliability.
+* 🏗️ **Production Cloud ERP & FinTech Architect:** Sole architect and lead engineer of a live commercial **Fleet, Legal Contract & FinTech Ledger ERP (`v1.11.0`)** with **White-Label Multi-Tenant SaaS** architecture & **UK DVLA VES Integration**, managing **200+ registered commercial motorcycles (150+ in active circulation)** in Birmingham, UK on **Google Cloud Platform (GCP)** with **~3.9ms internal API latency** and **99.9% uptime**.
+* 🧠 **Applied AI Agents & Multimodal Engineering:** Builder of production **Multi-Turn Autonomous AI Copilots (Google Gemini 3.5 Flash)** featuring **Zero-Trust Read-Only Text-to-SQL Engines**, **Multimodal Vision OCR** for statutory document verification, live DVLA vehicle verification, UK GDPR PII masking, and real-time USD token spend governance.
+* ⚡ **AI-Augmented Engineering Velocity:** Combining 16+ years of systems fundamentals with modern agentic workflows, automated TDD suites (**71 deterministic test suites / 380+ unit & integration tests**), and zero-downtime Git Hook CI/CD pipelines to ship enterprise-grade features with exceptional speed and reliability.
 * 🎓 **Academic & Technical Foundation:**
   * 🎓 **Degree in Systems Analysis & Development** — *UNINASSAU (2016)*
   * 📊 **Postgraduate Degree in Data Analysis** — *Data Science Academy*
@@ -36,16 +36,17 @@ What sets me apart is **End-to-End Domain Ownership**: I don't just write code i
 ## 🏆 Flagship Production System (Live in the UK)
 
 ### 🏍️ [Enterprise Fleet, FinTech Ledger & AI Operations Platform (UK Market)](https://github.com/tmuniz570/enterprise-fleet-management-showcase)
-> **Live Commercial Production (`v1.10.3`)** | *Python 3.10+ • Flask 3.0 • PostgreSQL 14/16 • Google Cloud Platform (GCP) • Gemini 3.5 Flash • Docker Compose • Caddy 2 • Nginx*
+> **Live Commercial Production (`v1.11.0`)** | *Python 3.10+ • Flask 3.0 • PostgreSQL 14/16 • Google Cloud Platform (GCP) • Gemini 3.5 Flash • UK DVLA VES API • Docker Compose • Caddy 2 • Nginx*
 
 A mission-critical Vertical SaaS & ERP engineered from the ground up to automate commercial motorcycle rentals, rent-to-buy instalment sales, weekly recurring billing, UK statutory vehicle compliance, and remote cryptographic contract execution.
 
 | Metric | Production Benchmark | Engineering Highlight |
 | :--- | :--- | :--- |
 | **Commercial Scale** | **200+ Registered Fleet Vehicles** | Full asset, V5C logbook, GPS tracker lifecycle, Rent-to-Buy state machine & UK claims |
-| **Multi-Tenant SaaS** | **White-Label & Docker Stack** | `TenantSettings` branding, 6 route/UI feature flags, dynamic PWA manifest, tier CLI provisioning & isolated Postgres/Caddy/Evolution containers |
+| **Multi-Tenant SaaS** | **White-Label & Docker Stack** | `TenantSettings` branding, 7 module toggles, dynamic PWA manifest, all-inclusive (`full`) CLI provisioning & isolated Postgres/Caddy/Evolution containers |
+| **UK DVLA VES Sync** | **Nightly Fleet + Sold Audit** | Official GOV.UK API lookup, Direct Debit `Untaxed` detection, **V5C Antifraud Radar** & `Sold` bike MOT outreach automation |
 | **API Performance** | **~3.9ms P50 Latency** | SQLAlchemy `joinedload`, B-tree indexing, `vm.swappiness=10` & 07:45 AM cache warm-up |
-| **AI Executive Copilot** | **6+1 Turn Autonomous Agent** | 12 domain tools, AST-sandboxed Read-Only Text-to-SQL (`SELECT`/`WITH`) & Multimodal OCR |
+| **AI Executive Copilot** | **6+1 Turn Autonomous Agent** | 13 domain tools (incl. live DVLA lookup), AST-sandboxed Read-Only Text-to-SQL (`SELECT`/`WITH`) & Multimodal OCR |
 | **Concurrency Armor** | **Zero Double-Billing** | Multi-worker Gunicorn protected by POSIX `fcntl.flock` + DB `JobExecutionLock` mutexes |
 | **Legal & Compliance** | **100% Paperless UK Law** | Remote WhatsApp e-signing (`/assinar/<token>`), Schedule 1 Warranties, A4 Inspection PDF dossiers, DVLA SORN/MOT/askMID |
 | **Mobile PWA & Media** | **~85% Bandwidth Reduction** | Client-side HTML5 Canvas WebP compression for field yard check-in/out inspections |
@@ -89,7 +90,7 @@ A mission-critical Vertical SaaS & ERP engineered from the ground up to automate
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
-| **[`enterprise-fleet-management-showcase`](https://github.com/tmuniz570/enterprise-fleet-management-showcase)** | **Cloud ERP, FinTech & AI Agents** | Production Architecture Showcase of the UK Fleet ERP: White-Label Multi-Tenant SaaS & Docker Packaging, Multi-Turn Gemini 3.5 AI Copilot, Read-Only Text-to-SQL, Double-Entry Ledger, Remote e-Signing & GCP Hardening. |
+| **[`enterprise-fleet-management-showcase`](https://github.com/tmuniz570/enterprise-fleet-management-showcase)** | **Cloud ERP, FinTech & AI Agents** | Production Architecture Showcase of the UK Fleet ERP: White-Label Multi-Tenant SaaS & Docker Packaging, UK DVLA VES Integration & V5C Radar, Multi-Turn Gemini 3.5 AI Copilot, Read-Only Text-to-SQL, Double-Entry Ledger, Remote e-Signing & GCP Hardening. |
 | **[`MyFirstChatUsingGroqLangchain`](https://github.com/tmuniz570/MyFirstChatUsingGroqLangchain)** | **Conversational AI / LLMs** | Ultra-low-latency conversational AI implementation leveraging Python, LangChain, and the Groq LPU inference engine. |
 | **[`Beta-Bank-Churn-Analysis-and-Predict`](https://github.com/tmuniz570/Beta-Bank-Churn-Analysis-and-Predict)** | **Machine Learning (FinTech)** | Retail banking customer churn prediction using supervised classification, class imbalance optimization, and ROC-AUC evaluation (`Scikit-Learn`). |
 | **[`Insurance-Statement-Linear-Regression`](https://github.com/tmuniz570/Insurance-Statement-Linear-Regression)** | **Predictive Modeling** | Linear regression modeling and statistical feature analysis on insurance claim statements using Python and Pandas. |
