@@ -21,9 +21,9 @@ I am a pragmatic, business-first **Senior Full-Stack Systems Engineer and Soluti
 
 What sets me apart is **End-to-End Ownership**: I don't just ship isolated tickets—I have run real UK commercial operations on the ground. I identify revenue leakage, security gaps, and manual bottlenecks, and architect resilient production platforms all the way from Linux kernel tuning, SQL indexing, and UK GDPR/AES-256 governance up to mobile-first PWAs and AI executive copilots.
 
-* 🏗️ **Production Cloud ERP, FinTech & Security Architect:** Sole architect and lead engineer of a live commercial **Fleet Operations, Legal Contract & FinTech Ledger ERP (`v1.16.8`)** operating on **Google Cloud Platform (GCP)** with **198 active production motorcycles**, **300+ audited GPS trackers**, **~3.9ms internal latency**, **OpenSSL AES-256 encrypted offsite DR**, and **UK GDPR / PECR compliance**.
-* 🧠 **Applied AI Agents & Zero-Trust Text-to-SQL:** Builder of production **Multi-Turn AI Copilots (Google Gemini Flash/Pro)** featuring **PostgreSQL `READ ONLY` (`statement_timeout=5000ms`) Text-to-SQL sandboxes**, **Multimodal Vision OCR** for statutory documents, live GOV.UK vehicle verification, per-tool RBAC, free-text PII scrubbing, and real-time USD spend caps.
-* ⚡ **Engineering Velocity & Test Discipline:** Combining 16+ years of systems engineering fundamentals with modern TDD practices (**74 deterministic test suites / 422 automated tests** in isolated ephemeral DB sandboxes), zero-N+1 SQL optimization, and automated CI/CD hooks.
+* 🏗️ **Production Cloud ERP, FinTech & Security Architect:** Sole architect and lead engineer of a live commercial **Fleet Operations, Legal Contract & FinTech Ledger ERP (`v1.16.11`)** operating on **Google Cloud Platform (GCP)** with **198 active production motorcycles**, **300+ audited GPS trackers**, **~3.9ms internal latency**, **OpenSSL AES-256 encrypted offsite DR**, and **UK GDPR / PECR compliance**.
+* 🧠 **Applied AI Agents & Zero-Trust Text-to-SQL:** Builder of production **Multi-Turn AI Copilots (Google Gemini Flash/Pro)** featuring **top-level PostgreSQL `READ ONLY` (`statement_timeout=5000ms`) Text-to-SQL sandboxes**, **Multimodal Vision OCR** for statutory documents, live GOV.UK vehicle verification, per-tool RBAC, free-text PII scrubbing, and real-time USD spend caps.
+* ⚡ **Engineering Velocity & Test Discipline:** Combining 16+ years of systems engineering fundamentals with modern TDD practices (**75 deterministic test suites / 436 automated tests** in isolated ephemeral DB sandboxes), zero-N+1 SQL optimization, CI secret-hygiene gates, and automated CI/CD hooks.
 * 🎓 **Academic & Technical Foundation:**
   * 🎓 **B.Sc. in Systems Analysis & Development** — *UNINASSAU (2016)*
   * 📊 **Postgraduate Specialization in Data Analysis** — *Data Science Academy*
@@ -35,18 +35,18 @@ What sets me apart is **End-to-End Ownership**: I don't just ship isolated ticke
 
 ## 🏆 Flagship Production System (Live in the UK)
 
-### 🏍️ [Enterprise Fleet, FinTech Ledger & AI Operations Platform (`v1.16.8`)](https://github.com/tmuniz570/enterprise-fleet-management-showcase)
-> **Live Commercial Production** | *Python 3.10+ • Flask 3.0 (13 Blueprints) • PostgreSQL 14/16 • GCP & GCS • Google Gemini Flash/Pro • GOV.UK (DVLA VES + DVSA MOT) • Rewire GPS • ANPR IoT • Docker*
+### 🏍️ [Enterprise Fleet, FinTech Ledger & AI Operations Platform (`v1.16.11`)](https://github.com/tmuniz570/enterprise-fleet-management-showcase)
+> **Live Commercial Production** | *Python 3.10+ • Flask 3.1 (13 Blueprints) • PostgreSQL 14/16 • GCP & GCS • Google Gemini Flash/Pro • GOV.UK (DVLA VES + DVSA MOT) • Rewire GPS • ANPR IoT • Docker*
 
 | Dimension | Production Benchmark | Engineering Highlights |
 | :--- | :--- | :--- |
 | **Commercial Scale** | **198 Active Motorcycles / 300+ Trackers** | 24 normalized PostgreSQL tables managing rentals, hire-purchase (`Financed`), sales, claims, V5C vaults & Rewire GPS telematics |
-| **Performance & Edge** | **~3.9ms Latency / -69.3% Bandwidth** | Zero-N+1 batch preloading (-83% queries on `/api/contratos`), **20+ composite B-Tree indexes**, lock-free startup migrations, 906 KB lazy-loaded PDF engine & Nginx HTTP/2 + Gzip |
-| **Security & UK GDPR** | **Defense-in-Depth & AES-256 DR** | Fail-closed prod secrets, 2FA remote e-signing (`/assinar/<token>`), modular RBAC on `/static/uploads/*`, Admin DSAR JSON export & HMRC-safe anonymization, 730d audit log retention, OpenSSL `aes-256-cbc` PBKDF2 `.zip.enc` offsite GCS backups |
-| **AI Executive Copilot** | **13 Tools + Read-Only SQL + OCR** | Google Gemini Flash/Pro with PG `READ ONLY` + 5s timeout SQL sandbox, Multimodal Vision OCR, `8192`-token anti-truncation & free-text PII scrubbing |
-| **GOV.UK & Edge IoT** | **Nightly Sync + <15ms ANPR Stream** | Unified DVLA VES + OAuth2 DVSA MOT History (`In Trade`, `Scrap`, recalls, anti-clocking) + Windows Hikvision ISAPI `alertStream` daemon with persistent offline FIFO queue |
-| **Concurrency & Comms** | **Zero Double-Billing** | Gunicorn (`gthread`) guarded by POSIX `fcntl.flock`, atomic DB `JobExecutionLock`, two-phase `DISPATCHING` anti-ban WhatsApp queue & bank-transfer plate-reference reminders |
-| **Quality Assurance** | **74 Test Suites / 422 Passing Tests** | Ephemeral DB/upload isolation (`run_tests.py`) with mocked external APIs (zero live AI/GOV.UK cost in CI) |
+| **Performance & Mobile PWA** | **~3.9ms Latency / `@container` Cards** | Zero-N+1 batch preloading (-83% queries on `/api/contratos`), **20+ composite B-Tree indexes**, extracted cacheable `dashboard.js`, `viewport-fit=cover` + `pointer: coarse` 44px touch targets, 906 KB lazy PDF & Nginx HTTP/2 + Gzip (-69.3%) |
+| **Security & UK GDPR** | **Waves 1–4 & AES-256 DR** | Zero-Secrets CI gate, password-bound session revocation, auto `Secure` cookies, global CSP, 2FA remote e-signing, Finance allowlist on `/static/uploads/*`, DSAR & Art. 17 anonymization, `PGPASSWORD` env `.zip.enc` GCS backups |
+| **AI Executive Copilot** | **13 Tools + Read-Only SQL + OCR** | Google Gemini Flash/Pro with top-level PG `READ ONLY` + 5s timeout SQL sandbox, Multimodal OCR with budget tracking, `8192`-token anti-truncation & PII scrubbing |
+| **GOV.UK & Edge IoT** | **Nightly Sync + <15ms ANPR Stream** | Unified DVLA VES + OAuth2 DVSA MOT History (`In Trade`, `Scrap`, recalls, anti-clocking) + Windows Hikvision ISAPI `alertStream` daemon with offline FIFO queue & bounded `ThreadPoolExecutor` async triage |
+| **Concurrency & Comms** | **Zero Double-Billing** | Gunicorn (`gthread`) guarded by POSIX `fcntl.flock`, atomic DB `JobExecutionLock`, row-level `with_for_update` locks, two-phase `DISPATCHING` anti-ban WhatsApp queue & bank-transfer plate prompts |
+| **Quality Assurance** | **75 Test Suites / 436 Passing Tests** | Ephemeral DB/upload isolation (`run_tests.py`) with mocked external APIs (zero live AI/GOV.UK cost in CI) |
 
 👉 **[Read the Complete Engineering Case Study, Mermaid Diagrams & 10 STAR Deep-Dives ↗](https://github.com/tmuniz570/enterprise-fleet-management-showcase)**
 
@@ -63,7 +63,7 @@ What sets me apart is **End-to-End Ownership**: I don't just ship isolated ticke
 
 ### ⚙️ Backend, Databases & Security Engineering
 ![Python](https://img.shields.io/badge/Python_3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask_3.0_(Blueprints)-000000?style=flat-square&logo=flask&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask_3.1_(Blueprints)-000000?style=flat-square&logo=flask&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_14%2F16-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![OpenSSL](https://img.shields.io/badge/OpenSSL-AES--256_PBKDF2-721412?style=flat-square)
@@ -83,7 +83,7 @@ What sets me apart is **End-to-End Ownership**: I don't just ship isolated ticke
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
-| **[`enterprise-fleet-management-showcase`](https://github.com/tmuniz570/enterprise-fleet-management-showcase)** | **Cloud ERP, FinTech, Security & AI** | Architectural Showcase (`v1.16.8`): Read-Only PG Text-to-SQL Gemini Copilot, Waves 1–3 Security/Performance/UK GDPR (2FA e-signing, DSAR, AES-256 DR), GOV.UK DVLA/DVSA sync, ANPR Edge IoT, Rewire GPS & Docker SaaS. |
+| **[`enterprise-fleet-management-showcase`](https://github.com/tmuniz570/enterprise-fleet-management-showcase)** | **Cloud ERP, FinTech, Security & AI** | Architectural Showcase (`v1.16.11`): Top-level PG `READ ONLY` Gemini Copilot, Waves 1–4 Security/Performance/UK GDPR (Zero-Secrets CI gate, password-bound sessions, global CSP, 2FA e-signing, DSAR, AES-256 DR), Modern `@container` iPhone PWA, GOV.UK DVLA/DVSA sync, ANPR Edge IoT & Docker SaaS. |
 | **[`MyFirstChatUsingGroqLangchain`](https://github.com/tmuniz570/MyFirstChatUsingGroqLangchain)** | **Conversational AI / RAG** | Multi-source RAG assistant built with Python, LangChain & Groq LPU ingesting Web pages, YouTube transcripts, and PDFs. |
 | **[`Beta-Bank-Churn-Analysis-and-Predict`](https://github.com/tmuniz570/Beta-Bank-Churn-Analysis-and-Predict)** | **Machine Learning (FinTech)** | Retail banking churn classifier comparing Random Forest, Decision Tree & Logistic Regression with class imbalance tuning (F1 & ROC-AUC). |
 | **[`Insurance-Statement-Linear-Regression`](https://github.com/tmuniz570/Insurance-Statement-Linear-Regression)** | **ML & Privacy Engineering** | Insurance claim prediction paired with invertible-matrix privacy obfuscation (`Pandas`, `Scikit-Learn`, `NumPy`). |
