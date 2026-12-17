@@ -40,7 +40,7 @@ What sets me apart is **End-to-End Ownership**: I don't just ship isolated ticke
 
 | Dimension | Production Benchmark | Engineering Highlights |
 | :--- | :--- | :--- |
-| **Commercial Scale** | **185+ Active Motorcycles / 300+ Trackers** | 24 normalized PostgreSQL tables across 10 services managing rentals, hire-purchase (`Financed`), sales, claims, V5C vaults, OSM Fleet Live Map, unified payoff parity & `Scrap` exclusions |
+| **Commercial Scale** | **185+ Active Motorcycles / 300+ Trackers** | 25 normalized PostgreSQL tables across 11 services managing rentals, hire-purchase (`Financed`), sales, claims, V5C vaults, OSM Fleet Live Map, unified payoff parity & `Scrap` exclusions |
 | **Performance & Mobile PWA** | **~3.9ms Latency / Safari & HEIC `1600px` PWA** | Zero-N+1 batch preloading (-83% queries on `/api/contratos`), **30+ composite B-Tree indexes**, non-blocking OCR/telemetry sessions, iOS `16px` filter compliance + `document.hidden` polling guards, priority split Dashboard + `@container` cards, Safari/HEIC-safe `1600px` `alwaysKeepResolution` uploads & 906 KB lazy PDF |
 | **Security, 2FA & Zero-Trust DR** | **Enforced TOTP 2FA & E2EE Offsite DR** | Zero-dep RFC 6238 TOTP 2FA + QR SVG, 30d trusted device, Zero-Secrets CI gate, DSAR & Art. 17 anonymization, **append-only `--db-only` AES-256 dumps + `rclone crypt` E2EE uploads + 30d Versioning/Soft Delete + monthly restore drill + GCP Secret Manager** |
 | **AI Copilot & Document OCR** | **13 Tools + SQL + `responseSchema` OCR** | Google Gemini Flash/Pro (`x-goog-api-key` headers) with top-level PG `READ ONLY` + 5s timeout SQL sandbox, **`responseSchema` Structured Output PCN & Insurance OCR**, `8192`-token anti-truncation & PII scrubbing |
